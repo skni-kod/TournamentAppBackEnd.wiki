@@ -1,0 +1,2 @@
+TODO:
+Losowanie gierek na podstawie przycisku w QT, po wciśnięciu bierze ilość graczy, szuka 2^x gdzie 2^x >=ilosc graczy >2x-1. Po czym tworzy 2^x/2 ilość gier przy zapisanej rundzie 1. Po uzupełnieniu wszystkich wyników leci kolejny button, który pokazuje kolejnych przeciwników z drabinek.
